@@ -1,0 +1,84 @@
+contact:
+  name: "John Doe"
+  email: "john.doe@email.com"
+  phone: "+1-555-123-4567"
+  location: "San Francisco, CA"
+  linkedin: "linkedin.com/in/johndoe"
+  github: "github.com/johndoe"
+
+summary: |
+  Senior Software Engineer with 7+ years of experience designing and building
+  scalable web applications. Expertise in Python, cloud infrastructure, and
+  distributed systems. Proven track record of leading teams and delivering
+  high-impact projects on time.
+
+skills:
+  - category: "Languages"
+    items: ["Python", "JavaScript", "TypeScript", "Go", "SQL"]
+  - category: "Frameworks"
+    items: ["Django", "FastAPI", "React", "Node.js"]
+  - category: "Cloud & DevOps"
+    items: ["AWS", "Docker", "Kubernetes", "Terraform", "GitHub Actions"]
+  - category: "Databases"
+    items: ["PostgreSQL", "Redis", "MongoDB", "Elasticsearch"]
+
+experience:
+  - title: "Senior Software Engineer"
+    company: "Tech Solutions Inc."
+    location: "San Francisco, CA"
+    dates: "2021 - Present"
+    highlights:
+      - "Led development of microservices architecture serving 10M+ daily requests"
+      - "Reduced system latency by 45% through performance optimization initiatives"
+      - "Mentored team of 4 junior engineers, conducting code reviews and technical training"
+      - "Designed and implemented CI/CD pipelines reducing deployment time by 60%"
+
+  - title: "Software Engineer"
+    company: "StartupCo"
+    location: "Oakland, CA"
+    dates: "2018 - 2021"
+    highlights:
+      - "Built RESTful APIs using Python/Django serving 500K+ users"
+      - "Implemented automated testing suite achieving 90% code coverage"
+      - "Collaborated with product team to define technical requirements and roadmap"
+
+  - title: "Junior Developer"
+    company: "Web Agency LLC"
+    location: "Los Angeles, CA"
+    dates: "2016 - 2018"
+    highlights:
+      - "Developed responsive web applications using JavaScript and React"
+      - "Maintained and improved legacy PHP applications"
+      - "Participated in agile development processes and daily standups"
+
+education:
+  - degree: "Bachelor of Science in Computer Science"
+    school: "University of California, Berkeley"
+    location: "Berkeley, CA"
+    dates: "2012 - 2016"
+    gpa: "3.7/4.0"
+
+  - degree: "Full Stack Web Development Bootcamp"
+    school: "Code Academy"
+    location: "Online"
+    dates: "2015"
+    highlights:
+      - "Intensive 12-week program covering modern web development"
+      - "Built full-stack applications using JavaScript, Node.js, and React"
+      - "Collaborated on team projects using Git and agile methodologies"
+
+projects:
+  - name: "DataSync"
+    description: "Open-source tool for real-time database synchronization across multiple providers"
+    link: "github.com/johndoe/datasync"
+  - name: "API Monitor"
+    description: "Lightweight monitoring service for tracking API health and performance metrics"
+    link: "github.com/johndoe/api-monitor"
+
+certifications:
+  - name: "AWS Solutions Architect - Associate"
+    issuer: "Amazon Web Services"
+    date: "2023"
+  - name: "Certified Kubernetes Administrator"
+    issuer: "CNCF"
+    date: "2022"
